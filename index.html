@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PI - APELLIDO1 APELLIDO2</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #eef5fb;
+      color: #17202a;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #0b2f5b;
+      color: white;
+      padding: 18px 8%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      border-bottom: 5px solid #f4c542;
+    }
+
+    .logo-box {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .logo-box img {
+      width: 70px;
+      height: 70px;
+      object-fit: contain;
+      background: white;
+      padding: 6px;
+      border-radius: 8px;
+    }
+
+    .logo-box h1 {
+      margin: 0;
+      font-size: 1.4rem;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 12px;
+      font-weight: bold;
+      font-size: 0.9rem;
+    }
+
+    nav a:hover {
+      color: #f4c542;
+    }
+
+    main {
+      width: 86%;
+      max-width: 1100px;
+      margin: 30px auto;
+    }
+
+    section {
+      background: white;
+      margin-bottom: 25px;
+      padding: 28px;
+      border-radius: 16px;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+      border-left: 8px solid #0b5fa5;
+    }
+
+    h2 {
+      color: #0b2f5b;
+      margin-top: 0;
+      border-bottom: 2px solid #d9e7f5;
+      padding-bottom: 8px;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #ffffff, #dceeff);
+      text-align: center;
+      border-left: 8px solid #f4c542;
+    }
+
+    .hero h2 {
+      font-size: 2rem;
+      border: none;
+    }
+
+    .question {
+      background: #f7fbff;
+      border: 2px dashed #0b5fa5;
+      padding: 16px;
+      border-radius: 12px;
+      font-size: 1.1rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      margin-top: 20px;
+    }
+
+    .card {
+      background: #f7fbff;
+      border: 1px solid #c7daee;
+      padding: 18px;
+      border-radius: 12px;
+    }
+
+    .card h3 {
+      margin-top: 0;
+      color: #0b5fa5;
+    }
+
+    .science-image {
+      margin-top: 25px;
+      text-align: center;
+      background: #eef6ff;
+      padding: 20px;
+      border-radius: 14px;
+    }
+
+    svg {
+      max-width: 100%;
+      height: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 15px;
+      font-size: 0.95rem;
+    }
+
+    th {
+      background: #0b2f5b;
+      color: white;
+      padding: 12px;
+    }
+
+    td {
+      border: 1px solid #c7daee;
+      padding: 12px;
+      vertical-align: top;
+    }
+
+    td a {
+      color: #0b5fa5;
+      font-weight: bold;
+    }
+
+    .keyword {
+      background: #fff7d6;
+      border-left: 6px solid #f4c542;
+      padding: 16px;
+      border-radius: 10px;
+      font-size: 1.05rem;
+    }
+
+    button {
+      background: #0b5fa5;
+      color: white;
+      border: none;
+      padding: 12px 18px;
+      border-radius: 10px;
+      cursor: pointer;
+      font-weight: bold;
+      margin-top: 12px;
+    }
+
+    button:hover {
+      background: #073f70;
+    }
+
+    #extra-info {
+      display: none;
+      margin-top: 15px;
+      padding: 15px;
+      background: #eaf4ff;
+      border-radius: 10px;
+    }
+
+    .reflection {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+    }
+
+    footer {
+      text-align: center;
+      background: #0b2f5b;
+      color: white;
+      padding: 20px;
+      margin-top: 35px;
+    }
+
+    @media (max-width: 800px) {
+      header {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      nav a {
+        display: inline-block;
+        margin: 6px;
+      }
+
+      .grid,
+      .reflection {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo-box">
+      <img src="logo-unein.png" alt="Logo de la institución">
+      <h1>PI - APELLIDO1 APELLIDO2</h1>
+    </div>
+
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#conexion">Física + Química</a>
+      <a href="#fuentes">Fuentes</a>
+      <a href="#concepto">Concepto</a>
+      <a href="#reflexion">Reflexión</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section id="inicio" class="hero">
+      <h2>Funcionamiento de las pilas y baterías</h2>
+
+      <p>
+        Esta página web explica cómo la sal influye en el derretimiento del hielo
+        durante 10 minutos en un vaso con agua fría.
+      </p>
+
+      <div class="question">
+        <strong>Pregunta guía:</strong>
+        ¿Por qué el hielo se derrite más rápido cuando se le agrega sal?
+      </div>
+    </section>
+
+    <section id="conexion">
+      <h2>Conexión entre Física y Química</h2>
+
+      <div class="grid">
+        <div class="card">
+          <h3>Idea de Física</h3>
+          <p>
+            El hielo absorbe calor del ambiente y cambia de estado sólido a líquido.
+            Este proceso se relaciona con la transferencia de calor y los cambios de estado.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Idea de Química</h3>
+          <p>
+            La sal se disuelve en el agua y forma una solución que modifica el punto
+            de congelación del agua.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Conexión entre ambas materias</h3>
+          <p>
+            La Química explica cómo la sal cambia las propiedades del agua, mientras que
+            la Física explica cómo ocurre la transferencia de calor que derrite el hielo.
+          </p>
+        </div>
+      </div>
+
+      <div class="science-image">
+        <h3>Imagen explicativa del fenómeno</h3>
+        <img src="proceso.png" alt="Logo de la institución">
+        
+      </div>
+    </section>
+
+    <section id="fuentes">
+      <h2>Fuentes consultadas</h2>
+
+      <p>
+        Las fuentes deben ser académicas, educativas o institucionales.
+        No se debe escribir únicamente “Google” o “internet”.
+      </p>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Tema</th>
+            <th>Autor o institución</th>
+            <th>Fecha</th>
+            <th>Link académico</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td>¿Qué hay detrás del enchufe? Atención a la diversidad en la asignatura de Física y Química</td>
+            <td>Rodriguez Perez</td>
+            <td>2023</td>
+            <td>
+              <a href="https://gredos.usal.es/handle/10366/152794" target="_blank">
+                Ver fuente
+              </a>
+            </td>
+          </tr>
+
+          <tr>
+            <td>Cambios de estado de la materia</td>
+            <td>Khan Academy</td>
+            <td>s.f.</td>
+            <td>
+              <a href="https://www.khanacademy.org/science/ms-chemistry/xc370bc422b7f75fc%3Aphysical-properties-of-matter/xc370bc422b7f75fc%3Astates-of-matter-and-phase-changes/a/states-of-matter-and-phase-changes" target="_blank">
+                Ver fuente
+              </a>
+            </td>
+          </tr>
+
+          <tr>
+            <td>Simulaciones científicas de Física y Química</td>
+            <td>PhET Interactive Simulations, University of Colorado Boulder</td>
+            <td>s.f.</td>
+            <td>
+              <a href="https://phet.colorado.edu/" target="_blank">
+                Ver fuente
+              </a>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="concepto">
+      <h2>Palabra científica obligatoria</h2>
+
+      <div class="keyword">
+        <strong>Punto de congelación:</strong>
+        temperatura a la cual una sustancia pasa del estado líquido al estado sólido.
+        En una solución con sal, el punto de congelación del agua disminuye.
+      </div>
+
+      <button onclick="mostrarExplicacion()">Mostrar explicación sencilla</button>
+
+      <div id="extra-info">
+        <p>
+          La sal no calienta el hielo. Lo que ocurre es que, al disolverse en el agua,
+          cambia sus propiedades. Por eso, el agua con sal necesita una temperatura más baja
+          para congelarse. Esto facilita que el hielo se derrita en menos tiempo.
+        </p>
+      </div>
+    </section>
+
+    <section id="reflexion">
+      <h2>Decisión personal y dificultad presentada</h2>
+
+      <div class="reflection">
+        <div class="card">
+          <h3>Decisión personal tomada</h3>
+          <p>
+            Decidí comparar un vaso con hielo solo y otro vaso con hielo y sal
+            para observar cuál se derrite más rápido.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Dificultad o duda surgida</h3>
+          <p>
+            Me costó entender por qué la sal no “calienta” el hielo, sino que cambia
+            la forma en que el agua se congela o derrite.
+          </p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Proyecto Interdisciplinario de Programación, Física y Química | 2do BGU</p>
+  </footer>
+
+  <script>
+    function mostrarExplicacion() {
+      const caja = document.getElementById("extra-info");
+
+      if (caja.style.display === "block") {
+        caja.style.display = "none";
+      } else {
+        caja.style.display = "block";
+      }
+    }
+  </script>
+
+</body>
+</html>
